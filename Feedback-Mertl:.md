@@ -1,1 +1,2 @@
-Test
+- Die 1:1 Beziehung zwischen "Kurs" und "Nimmt_teil" sollte eher eine 1:n-Beziehung sein -> Ein Kurs hat mehrere teilnahmen
+- Zwischen "Gebuehren" und "Kurs" fehlt glaube ich auch noch eine N:M-Beziehung -> Gebühren-Table hat ja auch KursNr mit drin
